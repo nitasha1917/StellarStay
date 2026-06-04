@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stay Hotels - Login</title>
+    <link rel="stylesheet" type="text/css" href="/css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Stellar Stay Hotels</h1>
+            </nav>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h1>Login</h1>
+            <% if (errors.length> 0) { %>
+                <div class="error-box">
+                    <ul>
+                        <% errors.forEach(function(error) { %>
+                            <li>
+                                <%= error %>
+                            </li>
+                            <% }) %>
+                    </ul>
+                </div>
+                <% } %>
+                    <form id="loginForm" action="/login" method="POST">
+                        <div class="input-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Enter your password"
+                                required>
+                            <button type="button" id="togglePassword" aria-label="Show password">
+                                <!-- //<i class="fas fa-eye"></i> -->
+                            </button>
+                        </div>
+                        <button type="submit">Login</button>
+                    </form>
+                    <p class="footer-text">Don't have an account? <a href="/signup">Sign up</a></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+    </footer>
+
+    <script src="/login.js"></script>
+</body>
+
+</html>

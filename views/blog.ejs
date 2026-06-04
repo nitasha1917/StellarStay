@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stay Hotels - Blog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/blog.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Stellar Stay Hotels Blog</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search blog...">
+                <button type="submit">Search</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="/images/banner1.jpg" alt="Travel Inspiration">
+        </section>
+        <section class="articles">
+            <div class="blog-sections">
+                <!-- Travel Tips Section -->
+                <article class="left-section">
+                    <div class="container">
+                        <h2>Travel Tips for Your Next Adventure</h2>
+                        <div class="travel-tips">
+                            <img src="/images/bag1.jpg" alt="Travel Bags">
+                            <p>
+                                While traveling, experience starts to save you both money and headaches abroad.
+                                Looking back at our early months traveling we think (face-in-palm) of the costly mistakes we made.
+                                We wanted to share these tips to save you from the situations we put ourselves in.
+                            </p>
+                            <ol>
+                                <li>Pack light to save space and avoid extra luggage fees.</li>
+                                <li>Always carry a portable charger for your devices.</li>
+                                <li>Keep copies of your important documents, like passports.</li>
+                                <li>Use packing cubes to stay organized.</li>
+                                <li>Research local customs and etiquette beforehand.</li>
+                                <li>Carry a reusable water bottle to stay hydrated.</li>
+                                <li>Invest in travel insurance for peace of mind.</li>
+                                <li>Always have a small first-aid kit handy.</li>
+                                <li>Download offline maps of your destination.</li>
+                                <li>Keep snacks for long travel days.</li>
+                            </ol>
+                        </div>
+                        <a href="#" class="explore-btn">Explore More</a>
+                    </div>
+                </article>
+
+                <!-- Top Destinations Section -->
+                <article class="right-section">
+                    <div class="container">
+                        <h2>Top Destinations to Visit</h2>
+                        <div class="top-destinations">
+                            <div class="destination">
+                                <img src="/images/beach.jpg" alt="Destination 1">
+                                <p>Breathtaking views of the Stellar Stay Beach Resort.</p>
+                            </div>
+                            <div class="destination">
+                                <img src="/images/mountain.jpg" alt="Destination 2">
+                                <p>Prepare a visit early, Our Stellar Stay Mountain Lodge is always booked.</p>
+                            </div>
+                            <div class="destination">
+                                <img src="/images/urban.jpg" alt="Destination 3">
+                                <p>Our pristine Stellar Stay Alpine Hotel with luxurious comfort.</p>
+                            </div>
+                            <div class="destination">
+                                <img src="/images/heritage.jpg" alt="Destination 4">
+                                <p>Historic at Stellar Stay Heritage Hotel. Pay one visit and take many wonders back.</p>
+                            </div>
+                        </div>
+                        <a href="#" class="explore-btn">Explore More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="comments">
+            <h2>Comments</h2>
+            <form>
+                <textarea placeholder="Leave a comment..."></textarea>
+                <button type="submit">Post Comment</button>
+            </form>
+            <div class="comment">
+                <p><strong>Anonymous User:</strong> Great article! Very informative. Looking forward to visit your top destinations with my family.</p>
+                <p><strong>UserPXTRD45:</strong> Fun article!</p>
+                <p><strong>AmritPal Singh:</strong> Food Taste?? gud or not?</p>
+                <p><strong>Vincy Goth:</strong> How cool!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const commentForm = document.querySelector('.comments form');
+            const commentTextArea = document.querySelector('.comments textarea');
+            const commentContainer = document.querySelector('.comments');
+
+            function createComment(username, commentText) {
+                const commentDiv = document.createElement('div');
+                commentDiv.classList.add('comment');
+                commentDiv.innerHTML = `<p><strong>${username}:</strong> ${commentText}</p>`;
+                commentContainer.appendChild(commentDiv);
+            }
+
+            commentForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                const commentText = commentTextArea.value.trim();
+                if(commentText) {
+                    createComment('Anonymous User', commentText);
+                    commentTextArea.value = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

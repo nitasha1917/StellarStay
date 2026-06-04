@@ -1,0 +1,7 @@
+
+{
+  "errors": [
+    "Email already exists. Please use a different email.",
+    "Username already exists. Please try another username."
+  ]
+}

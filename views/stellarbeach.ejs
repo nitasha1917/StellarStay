@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stellar Beach Resort - Booking</title>
+  <link rel="stylesheet" href="/css/stellarbeach.css">
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Stellar Beach Resort</h1>
+    <p>Book your stay with us at Stellar Stay Hotels</p>
+    <img src="/images/beach.jpg" alt="Stellar Beach Resort" width="100%" height="auto">
+  </header>
+
+  <main>
+    <section>
+      <h2>Booking Form</h2>
+
+      <div class="pricing">
+        <h3>Room Prices:</h3>
+        <ul>
+          <li><strong>Standard Room:</strong> ₹4,500 per night</li>
+          <li><strong>Deluxe Room:</strong> ₹6,800 per night</li>
+          <li><strong>Beachfront Suite:</strong> ₹9,200 per night</li>
+        </ul>
+      </div>
+
+      <form action="/book-stellarbeach" method="POST">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin" name="checkin" required>
+
+        <label for="checkout">Check-out Date:</label>
+        <input type="date" id="checkout" name="checkout" required>
+
+        <label for="members">Number of Family Members:</label>
+        <input type="number" id="members" name="members" min="1" required>
+
+        <label for="roomType">Room Type:</label>
+        <select id="roomType" name="roomType" required>
+          <option value="" disabled selected>Select a room type</option>
+          <option value="standard">Standard Room</option>
+          <option value="deluxe">Deluxe Room</option>
+          <option value="suite">Beachfront Suite</option>
+        </select>
+
+        <label for="specialRequests">Special Requests:</label>
+        <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requests?"></textarea>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

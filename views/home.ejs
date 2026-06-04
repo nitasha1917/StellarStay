@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stay Hotels - Home</title>
+    <!-- External CSS Links -->
+    <link rel="stylesheet" href="/css/home.css"> <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>
+                <img src="<%= basePath %>/logo.jpg" alt="Stellar Stay Logo" class="logo">
+                Stellar Stay Hotels
+            </h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="/portfolio">Portfolio</a></li>
+                    <li><a href="/discount">Offers</a></li>
+                    <li><a href="/signup">Sign Up</a></li>
+                    <li><a href="/login">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="subheader">
+        <div class="container">
+            <div class="search-wishlist">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search on Stellar Stay">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="/wishlist" class="wishlist"><i class="fas fa-heart"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="hero">
+            <div class="hero-content"></div>
+            <div class="subheading">-Stellar Stay Hotels-</div>
+        </div>
+
+        <div class="new-section">
+            <h1>Global Icon of Indian Hospitality</h1>
+            <p>Enter a realm of storied halls, sophisticated delights and unrivalled indulgence. Immerse yourself in the grandeur of luxury at our exquisite palaces, hotels, resorts and safaris.</p>
+        </div>
+
+        <section class="advertisements">
+            <div class="ad-box">
+                <a href="#"><img src="<%= basePath %>/beach.jpg" alt="Beach"></a>
+                <div class="ad-overlay">
+                    <p>Discover our tropical paradise</p>
+                    <a href="/stellarbeach" class="cta-button">Book Now</a>
+                </div>
+            </div>
+            <div class="ad-box">
+                <a href="#"><img src="<%= basePath %>/mountain.jpg" alt="Mountain"></a>
+                <div class="ad-overlay">
+                    <p>A cozy lodge nestled in the mountains just for you</p>
+                    <a href="/stellarlodge" class="cta-button">Book Now</a>
+                </div>
+            </div>
+            <div class="ad-box">
+                <a href="#"><img src="<%= basePath %>/gold.jpg" alt="Historic"></a>
+                <div class="ad-overlay">
+                    <p>Discover our historic hotel</p>
+                    <a href="/stellarheritage" class="cta-button">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="second-section">
+            <h1>Explore the World with Stellar Stay Hotels</h1>
+            <h2>From serene beaches to majestic mountains and historic landmarks, Stellar Stay Hotels offers luxurious accommodations in the most captivating destinations.</h2>
+        </div>
+
+        <section class="slider">
+            <div class="slides">
+                <% for (let i = 1; i <= 4; i++) { %>
+                    <div class="slide">
+                        <a href="/explore<%= i %>">
+                            <img src="<%= basePath %>/slide<%= i %>.jpg" alt="Slide <%= i %>">
+                            <div class="slide-caption">
+                                <a href="/explore<%= i %>" class="cta-button">Explore More</a>
+                            </div>
+                        </a>
+                    </div>
+                <% } %>
+            </div>
+            <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+            <a class="next" onclick="moveSlide(1)">&#10095;</a>
+        </section> 
+
+         <div class="third-section">
+            <h1>Stories Etched in Stone and Service</h1>
+            <h2>Step into a world where every corridor whispers a tale, and every moment is a tribute to refined elegance. Our distinguished hotels are more than places to stay — they are chapters of heritage, craftsmanship, and impeccable service. </h2>
+        </div>
+        
+        <section class="features">
+             
+        <h1>Hotels & Stories</h1>
+    </div>
+            <div class="feature-box">
+                <h3><a href="/blog">Blogs</a></h3>
+                <img src="<%= basePath %>/blog.jpg" class="feature-image" alt="Blog">
+                <p>Uncover Hidden Gems and Hotel Highlights.</p>
+            </div>
+            <div class="feature-box">
+                <h3><a href="/customer-reviews">Loved by Customers</a></h3>
+                <img src="<%= basePath %>/customer.jpg" class="feature-image" alt="Customer Reviews">
+                <p>Thousands of customers trust and love our services.</p>
+            </div>
+        </section>
+    </main>
+
+  <footer class="footer-expanded">
+  <div class="footer-columns">
+
+   <div class="footer-section subscribe">
+  <h4>SUBSCRIBE FOR LATEST UPDATES</h4>
+  <form action="/subscribe" method="POST">
+    <input type="email" name="email" placeholder="Enter your email address" required />
+    <button type="submit">SUBSCRIBE</button>
+  </form>
+</div>
+
+    <div class="footer-section contact">
+      <h4>FOR BOOKINGS CONTACT</h4>
+      <p>1-800-STELLAR</p>
+      <p>reservations@stellarstay.com</p>
+
+      <h4>CUSTOMER SUPPORT</h4>
+      <p>support@stellarstay.com</p>
+      <p>feedback@stellarstay.com</p>
+    </div>
+
+    <div class="footer-section quick-links">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li>Hotels</li>
+        <li>Dining</li>
+        <li>Wellness</li>
+        <li>Stellar Weddings</li>
+        <li>Event Spaces</li>
+        <li>Stellar Journal</li>
+        <li>Sitemap</li>
+        <li>Loyalty Program</li>
+      </ul>
+    </div>
+
+    <div class="footer-section quick-links">
+      <h4>&nbsp;</h4> <!-- for alignment -->
+      <ul>
+        <li>About Us</li>
+        <li>Holiday Packages</li>
+        <li>Special Offers</li>
+        <li>Gift Cards</li>
+        <li>Membership</li>
+        <li>Epic Experiences</li>
+        <li>Stellar Blog</li>
+      </ul>
+    </div>
+
+    <div class="footer-section social">
+      <h4>CONNECT WITH US</h4>
+      <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-linkedin-in"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-brands">
+    <h4>OUR BRANDS</h4>
+    <p>STELLAR GRAND | STELLAR SELECT | STELLAR BOUTIQUE | STELLAR RETREATS | STELLAR EXPRESS | STELLAR VILLAS | STELLAR URBAN</p>
+  </div>
+
+  <div class="footer-bottom">
+    <ul class="footer-links">
+      <li><a href="/terms">Terms of Use</a></li>
+      <li><a href="/contact-us">Contact Us</a></li>
+      <li><a href="/accessibility">Accessibility</a></li>
+      <li><a href="/privacy-policy">Privacy Policy</a></li>
+    </ul>
+    <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    <script src="/home.js"></script>
+
+    <script>
+    let slideIndex = 0;
+
+    function showSlide(index) {
+        const slides = document.querySelectorAll('.slide');
+        if (index >= slides.length) slideIndex = 0;
+        if (index < 0) slideIndex = slides.length - 1;
+
+        slides.forEach((slide, i) => {
+            slide.style.display = (i === slideIndex) ? 'block' : 'none';
+        });
+    }
+
+    function moveSlide(n) {
+        slideIndex += n;
+        showSlide(slideIndex);
+    }
+
+    setInterval(() => {
+        moveSlide(1);
+    }, 5000);
+
+    document.addEventListener('DOMContentLoaded', () => {
+        showSlide(slideIndex);
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stay Hotels - Sign Up</title>
+    <link rel="stylesheet" href="/css/signup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Stellar Stay Hotels</h1>
+
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="signup-container">
+            <div class="signup-box">
+                <h2>Create Your Account</h2>
+                <% if (errors && errors.length> 0) { %>
+                    <div class="error-box">
+                        <ul>
+                            <% errors.forEach(function(error) { %>
+                                <li>
+                                    <%= error %>
+                                </li>
+                                <% }); %>
+                        </ul>
+                    </div>
+                    <% } %>
+
+                        <form id="signupForm" action="/signup" method="POST">
+                            <div class="input-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" name="username" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="password">Create New Password</label>
+                                <input type="password" id="password" name="password" required>
+                                <i class="far fa-eye" id="togglePassword"></i>
+                            </div>
+                            <div class="input-group">
+                                <label for="confirmPassword">Confirm Password</label>
+                                <input type="password" id="confirmPassword" name="confirmPassword" required>
+                                <i class="far fa-eye" id="toggleConfirmPassword"></i>
+                            </div>
+                            <button type="submit">Sign Up</button>
+                        </form>
+                        <p class="footer-text">Already have an account? <a href="/login">Login</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stay Hotels - Facebook Profile</title>
+    <link rel="stylesheet" href="/css/facebook.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="profile">
+                <img src="<%= basePath %>/hot.jpg" alt="Stellar Stay Group Logo" class="profile-img">
+                <div class="profile-details">
+                    <h1>Stellar Stay Hotels</h1>
+                    <p>Your Trusted Luxury Hotels</p><br>
+                    <a href="tel:+1234567890" class="contact-btn">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="cover-photo">
+        <img src="<%= basePath %>/slide2.jpg" alt="Hotel Cover Photo">
+    </section>
+
+    <section class="profile-info">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <img src="<%= basePath %>/urban.jpg" alt="Profile Picture">
+                </div>
+                <div class="profile-description">
+                    <h2>Stellar Stay Hotels <i class="fas fa-check-circle verified"></i></h2>
+                    <p>Luxury Hotels | Comfort and Style</p>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="posts">
+        <div class="container">
+            <h2>Recent Posts</h2>
+            <% posts.forEach(post => { %>
+            <div class="post">
+                <div class="post-header">
+                    <img src="<%= basePath %>/<%= post.image %>" alt="User Profile" class="post-avatar">
+                    <span class="post-name"><%= post.name %></span>
+                    <span class="post-time"><%= post.time %></span>
+                </div>
+                <p class="post-content"><%= post.content %></p>
+                <div class="post-actions">
+                    <button><i class="far fa-thumbs-up"></i> Like</button>
+                    <button><i class="far fa-comment"></i> Comment</button>
+                    <button><i class="fas fa-share"></i> Share</button>
+                </div>
+            </div>
+            <% }) %>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 The Indian Hotels Company Limited. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

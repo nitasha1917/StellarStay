@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Stellar Stay Hotels</title>
+    <link rel="stylesheet" href="/css/hoteldis.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Stellar Stay Group</h1>
+        <p>Explore Our Hotels and Exclusive Discounts</p>
+    </header>
+    <main>
+        <section class="hotel-gallery">
+            <% hotels.forEach(function(hotel, index) { %>
+                <div class="hotel-card" onclick="openModal('modal<%= index + 1 %>')">
+                    <img src="<%= hotel.image %>" alt="<%= hotel.name %>">
+                    <h2><%= hotel.name %></h2>
+                </div>
+            <% }); %>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Stellar Stay Group. All rights reserved.</p>
+    </footer>
+    <script src="/js/scripts.js"></script>
+</body>
+</html>

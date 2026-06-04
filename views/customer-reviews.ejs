@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Reviews - Stellar Stay Hotels</title>
+  <link rel="stylesheet" href="/css/customer-reviews.css" />
+</head>
+<body>
+  <header>
+    <h1>Customer Reviews</h1>
+  </header>
+
+  <main>
+    <section class="reviews-gallery">
+      <h2>What Our Guests Are Saying</h2>
+      <% if (reviewMessage) { %>
+  <div class="thank-you-message"><%= reviewMessage %></div>
+<% } %>
+
+      <div class="gallery-grid">
+        <div class="review-card">
+          <img src="/images/cust1.jpg" alt="Guest 1" class="review-image" />
+          <div class="review-content">
+            <h3>Priya Sharma</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <p class="comment">“Absolutely loved the service and ambiance. Highly recommend!”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust2.jpg" alt="Guest 2" class="review-image" />
+          <div class="review-content">
+            <h3>Rahul Verma</h3>
+            <div class="rating">⭐⭐⭐⭐</div>
+            <p class="comment">“Great location and friendly staff. Will visit again.”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust3.jpg" alt="Guest 3" class="review-image" />
+          <div class="review-content">
+            <h3>Sneha Mehta</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <p class="comment">“Impeccable cleanliness and cozy rooms. A perfect getaway!”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust4.jpg" alt="Guest 4" class="review-image" />
+          <div class="review-content">
+            <h3>Arjun Desai</h3>
+            <div class="rating">⭐⭐⭐</div>
+            <p class="comment">“Decent stay but breakfast options could be better.”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust5.jpg" alt="Guest 5" class="review-image" />
+          <div class="review-content">
+            <h3>Isha Reddy</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <p class="comment">“One of the best hotel experiences I've had in years!”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust6.jpg" alt="Guest 6" class="review-image" />
+          <div class="review-content">
+            <h3>Karan Malhotra</h3>
+            <div class="rating">⭐⭐⭐⭐</div>
+            <p class="comment">“Smooth check-in and great hospitality. Loved the pool area!”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust7.jpg" alt="Guest 7" class="review-image" />
+          <div class="review-content">
+            <h3>Ananya Kapoor</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <p class="comment">“Beautiful interiors and a relaxing atmosphere. 10/10!”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust8.jpg" alt="Guest 8" class="review-image" />
+          <div class="review-content">
+            <h3>Neeraj Bhatt</h3>
+            <div class="rating">⭐⭐⭐</div>
+            <p class="comment">“It was a decent stay. Room service could be quicker.”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust9.jpg" alt="Guest 9" class="review-image" />
+          <div class="review-content">
+            <h3>Tanvi Joshi</h3>
+            <div class="rating">⭐⭐⭐⭐</div>
+            <p class="comment">“Lovely views from the room. Staff was courteous and prompt.”</p>
+          </div>
+        </div>
+        <div class="review-card">
+          <img src="/images/cust10.jpg" alt="Guest 10" class="review-image" />
+          <div class="review-content">
+            <h3>Manav Singh</h3>
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+            <p class="comment">“Hands down the most comfortable stay I’ve had in ages.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="submit-cta">
+      <h2>Share Your Experience</h2>
+      <p>We'd love to feature your review! Submit your feedback and a photo.</p>
+      <a href="/submit-review" class="submit-button">Submit Your Review</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 The Indian Hotels Company Limited. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
+<script>
+  setTimeout(() => {
+    const msg = document.querySelector('.thank-you-message');
+    if (msg) {
+      msg.style.display = 'none';
+    }
+  }, 4000);
+</script>
